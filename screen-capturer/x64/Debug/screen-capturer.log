@@ -1,0 +1,17 @@
+﻿  client.cpp
+  launcher.cpp
+  remote_frame_region.h
+  server.cpp
+  Generating Code...
+LINK : warning LNK4098: defaultlib 'LIBCMTD' conflicts with use of other libs; use /NODEFAULTLIB:library
+server.obj : error LNK2001: unresolved external symbol IID_IND2CompletionQueue
+server.obj : error LNK2001: unresolved external symbol IID_IND2MemoryRegion
+server.obj : error LNK2001: unresolved external symbol IID_IND2QueuePair
+server.obj : error LNK2001: unresolved external symbol IID_IND2Connector
+server.obj : error LNK2001: unresolved external symbol IID_IND2Listener
+server.obj : error LNK2001: unresolved external symbol IID_IND2Adapter
+ndutil.lib(ndfrmwrk.obj) : error LNK2001: unresolved external symbol IID_INDAdapter
+ndutil.lib(ndprov.obj) : error LNK2001: unresolved external symbol IID_INDAdapter
+ndutil.lib(ndprov.obj) : error LNK2001: unresolved external symbol IID_IND2Provider
+ndutil.lib(ndprov.obj) : error LNK2001: unresolved external symbol IID_INDProvider
+C:\Users\yeongjet\project\screen-capturer\x64\Debug\screen-capturer.exe : fatal error LNK1120: 9 unresolved externals
